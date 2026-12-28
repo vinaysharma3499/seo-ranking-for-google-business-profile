@@ -55,14 +55,6 @@ Add each one with **Edit services > Add custom service**.
 | YouTube and podcast production | Planning, recording and editing of video podcasts, YouTube episodes, Reels and Shorts. |
 | Business growth consulting | A clear plan for channels, funnels and customer acquisition before you spend. |
 
-**Only if you really manage Google Ads for clients**, also add:
-
-| Service | Description |
-|---|---|
-| Google Ads management | Search, Maps and YouTube ad campaigns set up, tracked and improved around enquiries. |
-
-Your website does not mention Google Ads yet, so it needs a page for this service too.
-
 ## 5. Photos
 
 Use real photos, not stock images. Add these first, then 2 or 3 new ones each week:
@@ -157,7 +149,6 @@ Google Business Profile has **no keyword or tag box**. Use each phrase where it 
 | Best social media marketing agency in Delhi; Social media marketing agency in Shahdara; Social media management agency Delhi; Instagram marketing agency Delhi | Social media and Instagram services, week 4 post | /social-media-marketing/ |
 | YouTube marketing agency Delhi | YouTube and podcast service | /podcast-production-video-content/ |
 | Performance marketing agency in Delhi; Meta Ads agency in Delhi; Facebook Ads agency Delhi | Meta Ads and performance services, week 2 post | /meta-ads-performance-marketing/ |
-| Google Ads agency in Delhi; Google Ads management Delhi | Google Ads service, only if offered | New page, only if offered |
 | SEO company in Shahdara; SEO services Delhi | SEO and local SEO services, week 3 post | /seo-google-business-profile/ |
 | Lead generation agency Delhi; Marketing automation agency Delhi | Lead generation and automation services, week 6 post | /lead-generation-automation/ |
 | Website development company Delhi | Website service, week 5 post | /website-design-development/ |
@@ -165,3 +156,5 @@ Google Business Profile has **no keyword or tag box**. Use each phrase where it 
 | Influencer marketing agency Delhi | Influencer marketing service | /influencer-marketing/ |
 
 Keep it to one Shahdara page and one East Delhi page. Near-identical pages for every locality can be treated as spam by Google.
+
+The Google Ads keywords are left out on purpose, because Socialize Media does not offer that service.
