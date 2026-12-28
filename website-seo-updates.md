@@ -34,7 +34,7 @@ Pages with no links to them are harder for Google to find. In Elementor, make th
 
 ## 4. Make the experience claim match
 
-The site says both "7+ years" and "more than five years". Decide which is true. If it is 7+, change these:
+The correct figure is **7+ years**, confirmed by the business. These sentences still say five, so change them:
 
 | Page | Text to change | Change to |
 |---|---|---|
@@ -43,8 +43,6 @@ The site says both "7+ years" and "more than five years". Decide which is true. 
 | About Us, our story | Over more than five years and 200+ customers | Over more than seven years and 200+ customers |
 | About Us, founder | With more than five years of experience | With more than seven years of experience |
 | About Us, why choose us | With over five years of experience | With over seven years of experience |
-
-If five is true, change every "7+ years" to "5+ years" instead, on these same pages plus Industries and Services.
 
 ## 5. Add missing Google descriptions
 
